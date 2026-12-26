@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:42:05.781403+00:00",
+  "generated_at": "2026-12-26T02:08:29.868195+00:00",
   "criteria": {
     "us_min_market_cap": 50000000000,
     "india_min_market_cap_inr": 500000000000.0,
@@ -32,7 +32,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "GOOGL",
@@ -40,7 +40,7 @@
         "name": "Alphabet Inc. (Class A)",
         "sector": "Communication Services",
         "market_cap": 3601035427840,
-        "pe_ratio": 15.295562,
+        "pe_ratio": 15.311553,
         "debt_to_equity": 22.187,
         "revenue_growth_yoy_pct": 24.7,
         "earnings_growth_yoy_pct": -26.2,
@@ -59,7 +59,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "GOOG",
@@ -67,7 +67,7 @@
         "name": "Alphabet Inc. (Class C)",
         "sector": "Communication Services",
         "market_cap": 3555424731136,
-        "pe_ratio": 15.101829,
+        "pe_ratio": 15.093946,
         "debt_to_equity": 22.187,
         "revenue_growth_yoy_pct": 24.7,
         "earnings_growth_yoy_pct": -26.2,
@@ -86,7 +86,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "MSFT",
@@ -111,7 +111,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "NVDA",
@@ -136,7 +136,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "AMZN",
@@ -161,7 +161,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "AVGO",
@@ -186,7 +186,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "META",
@@ -211,7 +211,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "TSLA",
@@ -219,7 +219,7 @@
         "name": "Tesla, Inc.",
         "sector": "Consumer Discretionary",
         "market_cap": 1555489226752,
-        "pe_ratio": 432.43954,
+        "pe_ratio": 437.24445,
         "debt_to_equity": 18.295,
         "revenue_growth_yoy_pct": -0.2,
         "earnings_growth_yoy_pct": -43.6,
@@ -238,7 +238,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "BRK-B",
@@ -263,7 +263,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "LLY",
@@ -298,7 +298,7 @@
         "name": "Walmart",
         "sector": "Consumer Staples",
         "market_cap": 987512373248,
-        "pe_ratio": 45.184784,
+        "pe_ratio": 47.418247,
         "debt_to_equity": 77.307,
         "revenue_growth_yoy_pct": 5.2,
         "earnings_growth_yoy_pct": -19.5,
@@ -317,7 +317,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "MU",
@@ -344,7 +344,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "V",
@@ -352,7 +352,7 @@
         "name": "Visa Inc.",
         "sector": "Financials",
         "market_cap": 834106097664,
-        "pe_ratio": 35.936546,
+        "pe_ratio": 36.315746,
         "debt_to_equity": 63.568,
         "revenue_growth_yoy_pct": 13.2,
         "earnings_growth_yoy_pct": 21.9,
@@ -369,7 +369,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "JPM",
@@ -394,7 +394,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "AMD",
@@ -421,7 +421,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "XOM",
@@ -429,7 +429,7 @@
         "name": "ExxonMobil",
         "sector": "Energy",
         "market_cap": 653328318464,
-        "pe_ratio": 16.194136,
+        "pe_ratio": 16.477365,
         "debt_to_equity": 12.568,
         "revenue_growth_yoy_pct": 32.6,
         "earnings_growth_yoy_pct": 111.4,
@@ -498,7 +498,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "CSCO",
@@ -523,7 +523,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "ABBV",
@@ -531,7 +531,7 @@
         "name": "AbbVie",
         "sector": "Health Care",
         "market_cap": 517239865344,
-        "pe_ratio": 50.71404,
+        "pe_ratio": 50.278347,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 10.3,
         "earnings_growth_yoy_pct": 2282.1,
@@ -558,7 +558,7 @@
         "name": "Palantir Technologies",
         "sector": "Information Technology",
         "market_cap": 501561032704,
-        "pe_ratio": 139.7047,
+        "pe_ratio": 136.94737,
         "debt_to_equity": 1.986,
         "revenue_growth_yoy_pct": 95.9,
         "earnings_growth_yoy_pct": 144.4,
@@ -575,7 +575,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "COST",
@@ -583,7 +583,7 @@
         "name": "Costco",
         "sector": "Consumer Staples",
         "market_cap": 466765152256,
-        "pe_ratio": 47.984035,
+        "pe_ratio": 46.99777,
         "debt_to_equity": 35.62,
         "revenue_growth_yoy_pct": 12.6,
         "earnings_growth_yoy_pct": 25.8,
@@ -602,7 +602,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "PANW",
@@ -627,7 +627,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "CVX",
@@ -635,7 +635,7 @@
         "name": "Chevron Corporation",
         "sector": "Energy",
         "market_cap": 409236406272,
-        "pe_ratio": 15.099351,
+        "pe_ratio": 15.398678,
         "debt_to_equity": 16.769,
         "revenue_growth_yoy_pct": 34.8,
         "earnings_growth_yoy_pct": 178.0,
@@ -680,7 +680,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "KO",
@@ -708,7 +708,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "ORCL",
@@ -735,7 +735,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "GE",
@@ -768,7 +768,7 @@
         "name": "Merck & Co.",
         "sector": "Health Care",
         "market_cap": 342324019200,
-        "pe_ratio": 138.86,
+        "pe_ratio": 140.26262,
         "debt_to_equity": 119.928,
         "revenue_growth_yoy_pct": 4.7,
         "earnings_growth_yoy_pct": -12.0,
@@ -795,7 +795,7 @@
         "name": "Home Depot (The)",
         "sector": "Consumer Discretionary",
         "market_cap": 331686084608,
-        "pe_ratio": 23.326315,
+        "pe_ratio": 23.083334,
         "debt_to_equity": 341.739,
         "revenue_growth_yoy_pct": 4.9,
         "earnings_growth_yoy_pct": 2.8,
@@ -815,7 +815,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "BAC",
@@ -823,7 +823,7 @@
         "name": "Bank of America",
         "sector": "Financials",
         "market_cap": 327414939648,
-        "pe_ratio": 11.406251,
+        "pe_ratio": 11.324582,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 3.4,
         "earnings_growth_yoy_pct": -12.5,
@@ -842,7 +842,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "UNH",
@@ -892,7 +892,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "ANET",
@@ -900,7 +900,7 @@
         "name": "Arista Networks",
         "sector": "Information Technology",
         "market_cap": 296318369792,
-        "pe_ratio": 62.879353,
+        "pe_ratio": 61.078125,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 58.5,
         "earnings_growth_yoy_pct": 82.1,
@@ -917,7 +917,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "PM",
@@ -925,7 +925,7 @@
         "name": "Philip Morris International",
         "sector": "Consumer Staples",
         "market_cap": 287369330688,
-        "pe_ratio": 27.113234,
+        "pe_ratio": 26.915329,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 5.5,
         "earnings_growth_yoy_pct": -4.8,
@@ -942,7 +942,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "RTX",
@@ -1044,7 +1044,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "IBM",
@@ -1069,7 +1069,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "TXN",
@@ -1096,7 +1096,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "CRWD",
@@ -1121,7 +1121,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "MS",
@@ -1129,7 +1129,7 @@
         "name": "Morgan Stanley",
         "sector": "Financials",
         "market_cap": 263622983680,
-        "pe_ratio": 13.343354,
+        "pe_ratio": 13.3751,
         "debt_to_equity": 489.762,
         "revenue_growth_yoy_pct": 10.8,
         "earnings_growth_yoy_pct": 8.2,
@@ -1146,7 +1146,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "AMGN",
@@ -1198,7 +1198,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "GS",
@@ -1223,7 +1223,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "AMAT",
@@ -1248,7 +1248,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "LIN",
@@ -1301,7 +1301,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "DELL",
@@ -1309,7 +1309,7 @@
         "name": "Dell Technologies",
         "sector": "Information Technology",
         "market_cap": 230526074880,
-        "pe_ratio": 15.391756,
+        "pe_ratio": 15.586425,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 103.4,
         "earnings_growth_yoy_pct": 286.8,
@@ -1328,7 +1328,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "LRCX",
@@ -1353,7 +1353,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "GEV",
@@ -1388,7 +1388,7 @@
         "name": "Verizon",
         "sector": "Communication Services",
         "market_cap": 212576452608,
-        "pe_ratio": 13.017767,
+        "pe_ratio": 13.084184,
         "debt_to_equity": 182.021,
         "revenue_growth_yoy_pct": 1.5,
         "earnings_growth_yoy_pct": 6.8,
@@ -1405,7 +1405,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "AXP",
@@ -1432,7 +1432,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "GILD",
@@ -1484,7 +1484,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "WELL",
@@ -1509,7 +1509,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "APH",
@@ -1537,7 +1537,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "PEP",
@@ -1564,7 +1564,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "ABT",
@@ -1600,7 +1600,7 @@
         "name": "Citigroup",
         "sector": "Financials",
         "market_cap": 185747046400,
-        "pe_ratio": 10.958984,
+        "pe_ratio": 10.937622,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 8.0,
         "earnings_growth_yoy_pct": 53.4,
@@ -1617,7 +1617,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "TMUS",
@@ -1625,7 +1625,7 @@
         "name": "T-Mobile US",
         "sector": "Communication Services",
         "market_cap": 183137632256,
-        "pe_ratio": 17.033499,
+        "pe_ratio": 16.67213,
         "debt_to_equity": 211.32,
         "revenue_growth_yoy_pct": 7.4,
         "earnings_growth_yoy_pct": 33.6,
@@ -1644,7 +1644,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "KLAC",
@@ -1652,7 +1652,7 @@
         "name": "KLA Corporation",
         "sector": "Information Technology",
         "market_cap": 180590608384,
-        "pe_ratio": 34.824123,
+        "pe_ratio": 34.39206,
         "debt_to_equity": 91.864,
         "revenue_growth_yoy_pct": 28.9,
         "earnings_growth_yoy_pct": 38.8,
@@ -1669,7 +1669,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "QCOM",
@@ -1696,7 +1696,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "BLK",
@@ -1724,7 +1724,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "NEE",
@@ -1732,7 +1732,7 @@
         "name": "NextEra Energy",
         "sector": "Utilities",
         "market_cap": 176068837376,
-        "pe_ratio": 15.126125,
+        "pe_ratio": 15.044803,
         "debt_to_equity": 153.254,
         "revenue_growth_yoy_pct": 1.6,
         "earnings_growth_yoy_pct": 93.2,
@@ -1752,7 +1752,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "ADI",
@@ -1777,7 +1777,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "DE",
@@ -1813,7 +1813,7 @@
         "name": "Union Pacific Corporation",
         "sector": "Industrials",
         "market_cap": 172392054784,
-        "pe_ratio": 22.540792,
+        "pe_ratio": 22.628706,
         "debt_to_equity": 141.303,
         "revenue_growth_yoy_pct": 15.3,
         "earnings_growth_yoy_pct": 15.9,
@@ -1841,7 +1841,7 @@
         "name": "Danaher Corporation",
         "sector": "Health Care",
         "market_cap": 168488599552,
-        "pe_ratio": 39.519802,
+        "pe_ratio": 39.650665,
         "debt_to_equity": 51.8,
         "revenue_growth_yoy_pct": 8.3,
         "earnings_growth_yoy_pct": 37.8,
@@ -1883,7 +1883,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "SCHW",
@@ -1910,7 +1910,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "T",
@@ -1935,7 +1935,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "COP",
@@ -1943,7 +1943,7 @@
         "name": "ConocoPhillips",
         "sector": "Energy",
         "market_cap": 161081344000,
-        "pe_ratio": 14.0453615,
+        "pe_ratio": 14.356165,
         "debt_to_equity": 35.25,
         "revenue_growth_yoy_pct": 29.3,
         "earnings_growth_yoy_pct": 141.9,
@@ -1971,7 +1971,7 @@
         "name": "TJX Companies",
         "sector": "Consumer Discretionary",
         "market_cap": 152720490496,
-        "pe_ratio": 25.42441,
+        "pe_ratio": 25.332123,
         "debt_to_equity": 125.007,
         "revenue_growth_yoy_pct": 5.5,
         "earnings_growth_yoy_pct": 8.6,
@@ -1991,7 +1991,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "PFE",
@@ -1999,7 +1999,7 @@
         "name": "Pfizer",
         "sector": "Health Care",
         "market_cap": 152243093504,
-        "pe_ratio": 38.710144,
+        "pe_ratio": 38.157143,
         "debt_to_equity": 71.006,
         "revenue_growth_yoy_pct": -0.4,
         "earnings_growth_yoy_pct": -9.7,
@@ -2068,7 +2068,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "MRVL",
@@ -2093,7 +2093,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "LMT",
@@ -2145,7 +2145,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "IBKR",
@@ -2172,7 +2172,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "CB",
@@ -2180,7 +2180,7 @@
         "name": "Chubb Limited",
         "sector": "Financials",
         "market_cap": 138687119360,
-        "pe_ratio": 12.660622,
+        "pe_ratio": 12.722748,
         "debt_to_equity": 32.945,
         "revenue_growth_yoy_pct": 0.3,
         "earnings_growth_yoy_pct": 4.4,
@@ -2200,7 +2200,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "STX",
@@ -2225,7 +2225,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "SPGI",
@@ -2252,7 +2252,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "WDC",
@@ -2277,7 +2277,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "VRTX",
@@ -2313,7 +2313,7 @@
         "name": "Accenture",
         "sector": "Information Technology",
         "market_cap": 133150834688,
-        "pe_ratio": 16.03409,
+        "pe_ratio": 15.44186,
         "debt_to_equity": 43.047,
         "revenue_growth_yoy_pct": 3.7,
         "earnings_growth_yoy_pct": 14.8,
@@ -2330,7 +2330,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "PGR",
@@ -2357,7 +2357,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "ETN",
@@ -2409,7 +2409,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "MO",
@@ -2436,7 +2436,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "BA",
@@ -2469,7 +2469,7 @@
         "name": "McKesson",
         "sector": "Health Care",
         "market_cap": 126177968128,
-        "pe_ratio": 28.474726,
+        "pe_ratio": 28.18829,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 7.6,
         "earnings_growth_yoy_pct": 17.0,
@@ -2494,7 +2494,7 @@
         "name": "Uber",
         "sector": "Industrials",
         "market_cap": 125923852288,
-        "pe_ratio": 36.27647,
+        "pe_ratio": 37.1506,
         "debt_to_equity": 61.24,
         "revenue_growth_yoy_pct": 9.6,
         "earnings_growth_yoy_pct": -92.0,
@@ -2561,7 +2561,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "LOW",
@@ -2588,7 +2588,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "SBUX",
@@ -2596,7 +2596,7 @@
         "name": "Starbucks",
         "sector": "Consumer Discretionary",
         "market_cap": 121603063808,
-        "pe_ratio": 48.262444,
+        "pe_ratio": 47.19469,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": -4.5,
         "earnings_growth_yoy_pct": 405.3,
@@ -2615,7 +2615,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "PH",
@@ -2651,7 +2651,7 @@
         "name": "Medtronic",
         "sector": "Health Care",
         "market_cap": 115600031744,
-        "pe_ratio": 18.267443,
+        "pe_ratio": 18.16185,
         "debt_to_equity": 57.624,
         "revenue_growth_yoy_pct": 4.5,
         "earnings_growth_yoy_pct": 105.6,
@@ -2704,7 +2704,7 @@
         "name": "CME Group",
         "sector": "Financials",
         "market_cap": 115240394752,
-        "pe_ratio": 25.922705,
+        "pe_ratio": 25.798077,
         "debt_to_equity": 14.507,
         "revenue_growth_yoy_pct": 13.0,
         "earnings_growth_yoy_pct": 16.1,
@@ -2721,7 +2721,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "SYK",
@@ -2729,7 +2729,7 @@
         "name": "Stryker Corporation",
         "sector": "Health Care",
         "market_cap": 113819000832,
-        "pe_ratio": 32.67541,
+        "pe_ratio": 31.772585,
         "debt_to_equity": 65.793,
         "revenue_growth_yoy_pct": 7.6,
         "earnings_growth_yoy_pct": -11.7,
@@ -2775,7 +2775,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "NEM",
@@ -2810,7 +2810,7 @@
         "name": "Airbnb",
         "sector": "Consumer Discretionary",
         "market_cap": 110170546176,
-        "pe_ratio": 34.76836,
+        "pe_ratio": 34.637897,
         "debt_to_equity": 27.008,
         "revenue_growth_yoy_pct": 18.9,
         "earnings_growth_yoy_pct": 42.7,
@@ -2827,7 +2827,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "SO",
@@ -2835,7 +2835,7 @@
         "name": "Southern Company",
         "sector": "Utilities",
         "market_cap": 109882949632,
-        "pe_ratio": 21.746542,
+        "pe_ratio": 21.547943,
         "debt_to_equity": 168.493,
         "revenue_growth_yoy_pct": 13.0,
         "earnings_growth_yoy_pct": 14.3,
@@ -2854,7 +2854,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "REGN",
@@ -2912,7 +2912,7 @@
         "name": "Equinix",
         "sector": "Real Estate",
         "market_cap": 106210500608,
-        "pe_ratio": 65.38452,
+        "pe_ratio": 64.44204,
         "debt_to_equity": 181.481,
         "revenue_growth_yoy_pct": 10.4,
         "earnings_growth_yoy_pct": 29.4,
@@ -2929,7 +2929,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "MAR",
@@ -2937,7 +2937,7 @@
         "name": "Marriott International",
         "sector": "Consumer Discretionary",
         "market_cap": 103890149376,
-        "pe_ratio": 40.22433,
+        "pe_ratio": 41.25256,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 11.3,
         "earnings_growth_yoy_pct": 13.9,
@@ -2956,7 +2956,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "COF",
@@ -2964,7 +2964,7 @@
         "name": "Capital One",
         "sector": "Financials",
         "market_cap": 103391526912,
-        "pe_ratio": 10.564229,
+        "pe_ratio": 10.531863,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 6.2,
         "earnings_growth_yoy_pct": 16.2,
@@ -2981,7 +2981,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "GD",
@@ -3067,7 +3067,7 @@
         "name": "Marsh McLennan",
         "sector": "Financials",
         "market_cap": 101897961472,
-        "pe_ratio": 25.419928,
+        "pe_ratio": 25.943098,
         "debt_to_equity": 149.779,
         "revenue_growth_yoy_pct": 8.1,
         "earnings_growth_yoy_pct": 11.9,
@@ -3084,7 +3084,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "ICE",
@@ -3109,7 +3109,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "MRNA",
@@ -3142,7 +3142,7 @@
         "name": "Duke Energy",
         "sector": "Utilities",
         "market_cap": 100691525632,
-        "pe_ratio": 18.90776,
+        "pe_ratio": 18.935484,
         "debt_to_equity": 162.977,
         "revenue_growth_yoy_pct": 6.6,
         "earnings_growth_yoy_pct": 10.0,
@@ -3161,7 +3161,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "PWR",
@@ -3219,7 +3219,7 @@
         "name": "Sandisk",
         "sector": "Information Technology",
         "market_cap": 99557015552,
-        "pe_ratio": 5.8501673,
+        "pe_ratio": 5.5920715,
         "debt_to_equity": 1.108,
         "revenue_growth_yoy_pct": 377.9,
         "earnings_growth_yoy_pct": 6909.6,
@@ -3236,7 +3236,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "HWM",
@@ -3244,7 +3244,7 @@
         "name": "Howmet Aerospace",
         "sector": "Industrials",
         "market_cap": 99351494656,
-        "pe_ratio": 48.988235,
+        "pe_ratio": 48.70175,
         "debt_to_equity": 80.198,
         "revenue_growth_yoy_pct": 29.4,
         "earnings_growth_yoy_pct": 49.5,
@@ -3286,7 +3286,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "PSX",
@@ -3364,7 +3364,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 18.5
+        "sector_pe_avg": 18.4
       },
       {
         "symbol": "MMM",
@@ -3426,7 +3426,7 @@
         "name": "BNY Mellon",
         "sector": "Financials",
         "market_cap": 95578497024,
-        "pe_ratio": 15.72979,
+        "pe_ratio": 15.6604185,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 11.5,
         "earnings_growth_yoy_pct": 24.5,
@@ -3445,7 +3445,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "AMT",
@@ -3470,7 +3470,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "MSI",
@@ -3495,7 +3495,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "WMB",
@@ -3503,7 +3503,7 @@
         "name": "Williams Companies",
         "sector": "Energy",
         "market_cap": 93527646208,
-        "pe_ratio": 28.773077,
+        "pe_ratio": 29.452755,
         "debt_to_equity": 157.877,
         "revenue_growth_yoy_pct": 12.3,
         "earnings_growth_yoy_pct": 5.9,
@@ -3528,7 +3528,7 @@
         "name": "Corning Inc.",
         "sector": "Information Technology",
         "market_cap": 92264669184,
-        "pe_ratio": 43.364372,
+        "pe_ratio": 43.54065,
         "debt_to_equity": 64.187,
         "revenue_growth_yoy_pct": 18.4,
         "earnings_growth_yoy_pct": 56.0,
@@ -3545,7 +3545,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "CSX",
@@ -3553,7 +3553,7 @@
         "name": "CSX Corporation",
         "sector": "Industrials",
         "market_cap": 91266646016,
-        "pe_ratio": 26.195766,
+        "pe_ratio": 25.786459,
         "debt_to_equity": 135.169,
         "revenue_growth_yoy_pct": 12.0,
         "earnings_growth_yoy_pct": 53.8,
@@ -3608,7 +3608,7 @@
         "name": "Emerson Electric",
         "sector": "Industrials",
         "market_cap": 90256179200,
-        "pe_ratio": 34.463314,
+        "pe_ratio": 34.319416,
         "debt_to_equity": 62.001,
         "revenue_growth_yoy_pct": 7.1,
         "earnings_growth_yoy_pct": 23.8,
@@ -3635,7 +3635,7 @@
         "name": "Carvana",
         "sector": "Consumer Discretionary",
         "market_cap": 88978006016,
-        "pe_ratio": 37.86385,
+        "pe_ratio": 38.77404,
         "debt_to_equity": 100.778,
         "revenue_growth_yoy_pct": 42.4,
         "earnings_growth_yoy_pct": 85.7,
@@ -3652,7 +3652,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "MNST",
@@ -3680,7 +3680,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "TT",
@@ -3713,7 +3713,7 @@
         "name": "KKR & Co.",
         "sector": "Financials",
         "market_cap": 86466134016,
-        "pe_ratio": 26.755682,
+        "pe_ratio": 27.618767,
         "debt_to_equity": 70.52,
         "revenue_growth_yoy_pct": -28.3,
         "earnings_growth_yoy_pct": 32.2,
@@ -3732,7 +3732,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "ECL",
@@ -3795,7 +3795,7 @@
         "name": "Simon Property Group",
         "sector": "Real Estate",
         "market_cap": 84647813120,
-        "pe_ratio": 15.995708,
+        "pe_ratio": 16.145847,
         "debt_to_equity": 540.113,
         "revenue_growth_yoy_pct": 13.3,
         "earnings_growth_yoy_pct": -17.1,
@@ -3814,7 +3814,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "SHW",
@@ -3875,7 +3875,7 @@
         "name": "Moody's Corporation",
         "sector": "Financials",
         "market_cap": 83711893504,
-        "pe_ratio": 31.32258,
+        "pe_ratio": 29.22938,
         "debt_to_equity": 223.271,
         "revenue_growth_yoy_pct": 0.8,
         "earnings_growth_yoy_pct": 17.8,
@@ -3895,7 +3895,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "USB",
@@ -3920,7 +3920,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "NOW",
@@ -3945,7 +3945,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "RCL",
@@ -3972,7 +3972,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "NOC",
@@ -3980,7 +3980,7 @@
         "name": "Northrop Grumman",
         "sector": "Industrials",
         "market_cap": 82715631616,
-        "pe_ratio": 17.92059,
+        "pe_ratio": 18.378788,
         "debt_to_equity": 93.127,
         "revenue_growth_yoy_pct": 6.7,
         "earnings_growth_yoy_pct": 2.9,
@@ -4022,7 +4022,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "SNPS",
@@ -4049,7 +4049,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "MDLZ",
@@ -4077,7 +4077,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "PNC",
@@ -4102,7 +4102,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "ITW",
@@ -4157,7 +4157,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "TRV",
@@ -4185,7 +4185,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "GM",
@@ -4193,7 +4193,7 @@
         "name": "General Motors",
         "sector": "Consumer Discretionary",
         "market_cap": 77328179200,
-        "pe_ratio": 20.05908,
+        "pe_ratio": 19.671675,
         "debt_to_equity": 202.592,
         "revenue_growth_yoy_pct": 2.9,
         "earnings_growth_yoy_pct": 176.3,
@@ -4210,7 +4210,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "DASH",
@@ -4237,7 +4237,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "CDNS",
@@ -4262,7 +4262,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "EOG",
@@ -4270,7 +4270,7 @@
         "name": "EOG Resources",
         "sector": "Energy",
         "market_cap": 76590489600,
-        "pe_ratio": 9.3552885,
+        "pe_ratio": 9.536475,
         "debt_to_equity": 24.96,
         "revenue_growth_yoy_pct": 42.7,
         "earnings_growth_yoy_pct": 97.4,
@@ -4317,7 +4317,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "KMI",
@@ -4394,7 +4394,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "NSC",
@@ -4472,7 +4472,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "FCX",
@@ -4553,7 +4553,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "TGT",
@@ -4561,7 +4561,7 @@
         "name": "Target Corporation",
         "sector": "Consumer Staples",
         "market_cap": 71510622208,
-        "pe_ratio": 14.359091,
+        "pe_ratio": 14.679367,
         "debt_to_equity": 104.361,
         "revenue_growth_yoy_pct": 7.1,
         "earnings_growth_yoy_pct": 75.5,
@@ -4581,7 +4581,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "VRT",
@@ -4589,7 +4589,7 @@
         "name": "Vertiv",
         "sector": "Industrials",
         "market_cap": 71447961600,
-        "pe_ratio": 34.682243,
+        "pe_ratio": 37.259037,
         "debt_to_equity": 61.012,
         "revenue_growth_yoy_pct": 61.2,
         "earnings_growth_yoy_pct": 91.2,
@@ -4633,7 +4633,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "TDG",
@@ -4691,7 +4691,7 @@
         "name": "Monolithic Power Systems",
         "sector": "Information Technology",
         "market_cap": 69995249664,
-        "pe_ratio": 79.165474,
+        "pe_ratio": 78.68805,
         "debt_to_equity": 0.572,
         "revenue_growth_yoy_pct": 63.1,
         "earnings_growth_yoy_pct": 47.3,
@@ -4708,7 +4708,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "AON",
@@ -4736,7 +4736,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "CI",
@@ -4769,7 +4769,7 @@
         "name": "Schlumberger",
         "sector": "Energy",
         "market_cap": 69417672704,
-        "pe_ratio": 22.830097,
+        "pe_ratio": 22.079811,
         "debt_to_equity": 47.08,
         "revenue_growth_yoy_pct": 5.8,
         "earnings_growth_yoy_pct": -2.0,
@@ -4838,7 +4838,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "AEP",
@@ -4866,7 +4866,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "APO",
@@ -4893,7 +4893,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "BSX",
@@ -4901,7 +4901,7 @@
         "name": "Boston Scientific",
         "sector": "Health Care",
         "market_cap": 68197715968,
-        "pe_ratio": 19.686192,
+        "pe_ratio": 19.852322,
         "debt_to_equity": 46.199,
         "revenue_growth_yoy_pct": 1.4,
         "earnings_growth_yoy_pct": -21.5,
@@ -4951,7 +4951,7 @@
         "name": "NXP Semiconductors",
         "sector": "Information Technology",
         "market_cap": 67429212160,
-        "pe_ratio": 20.949099,
+        "pe_ratio": 21.047993,
         "debt_to_equity": 88.071,
         "revenue_growth_yoy_pct": 19.3,
         "earnings_growth_yoy_pct": 40.3,
@@ -4968,7 +4968,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "DLR",
@@ -4996,7 +4996,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "GWW",
@@ -5048,7 +5048,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "APD",
@@ -5083,7 +5083,7 @@
         "name": "Allstate",
         "sector": "Financials",
         "market_cap": 65393479680,
-        "pe_ratio": 6.028056,
+        "pe_ratio": 5.993876,
         "debt_to_equity": 23.207,
         "revenue_growth_yoy_pct": 0.5,
         "earnings_growth_yoy_pct": -42.4,
@@ -5102,7 +5102,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "CAH",
@@ -5110,7 +5110,7 @@
         "name": "Cardinal Health",
         "sector": "Health Care",
         "market_cap": 64452456448,
-        "pe_ratio": 36.07374,
+        "pe_ratio": 35.387054,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 5.5,
         "earnings_growth_yoy_pct": 26.6,
@@ -5177,7 +5177,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "KMB",
@@ -5204,7 +5204,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 28.4
+        "sector_pe_avg": 28.5
       },
       {
         "symbol": "TEL",
@@ -5212,7 +5212,7 @@
         "name": "TE Connectivity",
         "sector": "Information Technology",
         "market_cap": 63176134656,
-        "pe_ratio": 19.906054,
+        "pe_ratio": 19.99637,
         "debt_to_equity": 45.814,
         "revenue_growth_yoy_pct": 11.9,
         "earnings_growth_yoy_pct": 39.1,
@@ -5229,7 +5229,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "BE",
@@ -5289,7 +5289,7 @@
         "name": "Nucor",
         "sector": "Materials",
         "market_cap": 62030606336,
-        "pe_ratio": 17.564333,
+        "pe_ratio": 17.745174,
         "debt_to_equity": 29.443,
         "revenue_growth_yoy_pct": 32.0,
         "earnings_growth_yoy_pct": 120.5,
@@ -5314,7 +5314,7 @@
         "name": "Ross Stores",
         "sector": "Consumer Discretionary",
         "market_cap": 61617426432,
-        "pe_ratio": 22.42361,
+        "pe_ratio": 22.792942,
         "debt_to_equity": 71.072,
         "revenue_growth_yoy_pct": 11.7,
         "earnings_growth_yoy_pct": 20.9,
@@ -5331,7 +5331,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "PSA",
@@ -5358,7 +5358,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "EW",
@@ -5366,7 +5366,7 @@
         "name": "Edwards Lifesciences",
         "sector": "Health Care",
         "market_cap": 61019000832,
-        "pe_ratio": 61.697674,
+        "pe_ratio": 62.05848,
         "debt_to_equity": 6.427,
         "revenue_growth_yoy_pct": 10.5,
         "earnings_growth_yoy_pct": 6.7,
@@ -5419,7 +5419,7 @@
         "name": "Oneok",
         "sector": "Energy",
         "market_cap": 59829747712,
-        "pe_ratio": 14.736025,
+        "pe_ratio": 14.488549,
         "debt_to_equity": 87.727,
         "revenue_growth_yoy_pct": 44.3,
         "earnings_growth_yoy_pct": 43.0,
@@ -5444,7 +5444,7 @@
         "name": "Dominion Energy",
         "sector": "Utilities",
         "market_cap": 58913337344,
-        "pe_ratio": 22.105612,
+        "pe_ratio": 21.888891,
         "debt_to_equity": 161.557,
         "revenue_growth_yoy_pct": 24.1,
         "earnings_growth_yoy_pct": 12.0,
@@ -5464,7 +5464,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "CRH",
@@ -5500,7 +5500,7 @@
         "name": "MetLife",
         "sector": "Financials",
         "market_cap": 57929793536,
-        "pe_ratio": 12.049673,
+        "pe_ratio": 11.894194,
         "debt_to_equity": 223.774,
         "revenue_growth_yoy_pct": 18.2,
         "earnings_growth_yoy_pct": 200.8,
@@ -5517,7 +5517,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "BDX",
@@ -5596,7 +5596,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "LITE",
@@ -5623,7 +5623,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "O",
@@ -5631,7 +5631,7 @@
         "name": "Realty Income",
         "sector": "Real Estate",
         "market_cap": 57153974272,
-        "pe_ratio": 41.047943,
+        "pe_ratio": 41.33103,
         "debt_to_equity": 75.244,
         "revenue_growth_yoy_pct": 10.2,
         "earnings_growth_yoy_pct": 23.8,
@@ -5651,7 +5651,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "PCAR",
@@ -5742,7 +5742,7 @@
         "name": "Honeywell Aerospace",
         "sector": "Industrials",
         "market_cap": 55163539456,
-        "pe_ratio": 49.856735,
+        "pe_ratio": 49.152542,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 2.4,
         "earnings_growth_yoy_pct": 12.8,
@@ -5787,7 +5787,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "VMRK",
@@ -5812,7 +5812,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 50.2
+        "sector_pe_avg": 50.1
       },
       {
         "symbol": "OXY",
@@ -5820,7 +5820,7 @@
         "name": "Occidental Petroleum",
         "sector": "Energy",
         "market_cap": 52534468608,
-        "pe_ratio": 11.70156,
+        "pe_ratio": 11.496717,
         "debt_to_equity": 28.803,
         "revenue_growth_yoy_pct": 19.0,
         "earnings_growth_yoy_pct": 149.4,
@@ -5864,7 +5864,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "HUM",
@@ -5922,7 +5922,7 @@
         "name": "Sempra",
         "sector": "Utilities",
         "market_cap": 51897847808,
-        "pe_ratio": 17.136068,
+        "pe_ratio": 16.989292,
         "debt_to_equity": 84.829,
         "revenue_growth_yoy_pct": 1.3,
         "earnings_growth_yoy_pct": 1036.3,
@@ -5942,7 +5942,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "FANG",
@@ -5950,7 +5950,7 @@
         "name": "Diamondback Energy",
         "sector": "Energy",
         "market_cap": 51562635264,
-        "pe_ratio": 23.546434,
+        "pe_ratio": 23.080475,
         "debt_to_equity": 29.313,
         "revenue_growth_yoy_pct": 32.0,
         "earnings_growth_yoy_pct": 62.1,
@@ -5994,7 +5994,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "TFC",
@@ -6002,7 +6002,7 @@
         "name": "Truist Financial",
         "sector": "Financials",
         "market_cap": 51355230208,
-        "pe_ratio": 11.043814,
+        "pe_ratio": 10.987179,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": -15.8,
         "earnings_growth_yoy_pct": -46.2,
@@ -6019,7 +6019,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 19.9
+        "sector_pe_avg": 19.8
       },
       {
         "symbol": "LHX",
@@ -6072,7 +6072,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       },
       {
         "symbol": "F",
@@ -6099,7 +6099,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 53.3
+        "sector_pe_avg": 53.6
       },
       {
         "symbol": "COHR",
@@ -6124,7 +6124,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 115.5
+        "sector_pe_avg": 115.4
       },
       {
         "symbol": "VST",
@@ -6149,7 +6149,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 20.2
+        "sector_pe_avg": 20.1
       }
     ],
     "India": [
@@ -6159,7 +6159,7 @@
         "name": "Reliance Industries Ltd.",
         "sector": "Oil Gas & Consumable Fuels",
         "market_cap": 16628784824320,
-        "pe_ratio": 20.250496,
+        "pe_ratio": 20.283922,
         "debt_to_equity": 44.325,
         "revenue_growth_yoy_pct": 29.8,
         "earnings_growth_yoy_pct": 40.7,
@@ -6176,7 +6176,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "HDFCBANK",
@@ -6201,7 +6201,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BHARTIARTL",
@@ -6209,7 +6209,7 @@
         "name": "Bharti Airtel Ltd.",
         "sector": "Telecommunication",
         "market_cap": 12104529608704,
-        "pe_ratio": 38.196495,
+        "pe_ratio": 38.877754,
         "debt_to_equity": 100.02,
         "revenue_growth_yoy_pct": 16.7,
         "earnings_growth_yoy_pct": 26.0,
@@ -6228,7 +6228,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 23.1
+        "sector_pe_avg": 23.2
       },
       {
         "symbol": "ICICIBANK",
@@ -6253,7 +6253,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "SBIN",
@@ -6280,7 +6280,34 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
+      },
+      {
+        "symbol": "TCS",
+        "yf_symbol": "TCS.NS",
+        "name": "Tata Consultancy Services Ltd.",
+        "sector": "Information Technology",
+        "market_cap": 8954403880960,
+        "pe_ratio": 17.34824,
+        "debt_to_equity": 9.83,
+        "revenue_growth_yoy_pct": 11.2,
+        "earnings_growth_yoy_pct": 15.0,
+        "price": 2474.9,
+        "week52_low": 1982.6,
+        "week52_high": 3324.9,
+        "all_time_high": 4553.75,
+        "sma20": 2578.54,
+        "sma50": 2504.3,
+        "sma100": 2376.2,
+        "sma200": 2349.85,
+        "rsi14": 44.2,
+        "volume_trend_pct": -23.3,
+        "trend": "Mixed",
+        "buying_range": true,
+        "buying_range_basis": [
+          "50DMA"
+        ],
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "BAJFINANCE",
@@ -6308,7 +6335,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "LT",
@@ -6361,34 +6388,6 @@
         "sector_pe_avg": 64.5
       },
       {
-        "symbol": "LICI",
-        "yf_symbol": "LICI.NS",
-        "name": "Life Insurance Corporation of India",
-        "sector": "Financial Services",
-        "market_cap": 5078972891136,
-        "pe_ratio": 8.178855,
-        "debt_to_equity": null,
-        "revenue_growth_yoy_pct": 9.8,
-        "earnings_growth_yoy_pct": 758.3,
-        "price": 401.5,
-        "week52_low": 362.83,
-        "week52_high": 450.92,
-        "all_time_high": 594.05,
-        "sma20": 408.94,
-        "sma50": 401.75,
-        "sma100": 403.59,
-        "sma200": 406.52,
-        "rsi14": 44.0,
-        "volume_trend_pct": -67.7,
-        "trend": "Downtrend",
-        "buying_range": true,
-        "buying_range_basis": [
-          "50DMA",
-          "100DMA"
-        ],
-        "sector_pe_avg": 27.3
-      },
-      {
         "symbol": "KOTAKBANK",
         "yf_symbol": "KOTAKBANK.NS",
         "name": "Kotak Mahindra Bank Ltd.",
@@ -6411,7 +6410,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "HINDUNILVR",
@@ -6436,7 +6435,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "INFY",
@@ -6461,7 +6460,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "AXISBANK",
@@ -6469,7 +6468,7 @@
         "name": "Axis Bank Ltd.",
         "sector": "Financial Services",
         "market_cap": 4341782282240,
-        "pe_ratio": 14.790872,
+        "pe_ratio": 14.5392885,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 21.1,
         "earnings_growth_yoy_pct": 39.0,
@@ -6486,7 +6485,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "TITAN",
@@ -6514,7 +6513,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "MARUTI",
@@ -6539,7 +6538,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "ADANIPORTS",
@@ -6574,7 +6573,7 @@
         "name": "Mahindra & Mahindra Ltd.",
         "sector": "Automobile and Auto Components",
         "market_cap": 4133023645696,
-        "pe_ratio": 19.936289,
+        "pe_ratio": 20.111015,
         "debt_to_equity": 133.325,
         "revenue_growth_yoy_pct": 25.6,
         "earnings_growth_yoy_pct": 25.8,
@@ -6591,7 +6590,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "HAL",
@@ -6599,7 +6598,7 @@
         "name": "Hindustan Aeronautics Ltd.",
         "sector": "Capital Goods",
         "market_cap": 3797304213504,
-        "pe_ratio": 39.94934,
+        "pe_ratio": 39.606586,
         "debt_to_equity": 0.023,
         "revenue_growth_yoy_pct": 14.9,
         "earnings_growth_yoy_pct": 15.9,
@@ -6616,7 +6615,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "HCLTECH",
@@ -6644,7 +6643,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "ETERNAL",
@@ -6652,7 +6651,7 @@
         "name": "Eternal Ltd.",
         "sector": "Consumer Services",
         "market_cap": 3750981009408,
-        "pe_ratio": 740.2727,
+        "pe_ratio": 768.2076,
         "debt_to_equity": 18.412,
         "revenue_growth_yoy_pct": 77.6,
         "earnings_growth_yoy_pct": 85.7,
@@ -6669,7 +6668,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "ITC",
@@ -6677,7 +6676,7 @@
         "name": "ITC Ltd.",
         "sector": "Fast Moving Consumer Goods",
         "market_cap": 3716025417728,
-        "pe_ratio": 19.635761,
+        "pe_ratio": 19.846052,
         "debt_to_equity": 0.683,
         "revenue_growth_yoy_pct": 3.9,
         "earnings_growth_yoy_pct": -18.8,
@@ -6694,7 +6693,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "ADANIPOWER",
@@ -6782,7 +6781,7 @@
         "name": "JSW Steel Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 3197399465984,
-        "pe_ratio": 11.20582,
+        "pe_ratio": 11.258813,
         "debt_to_equity": 61.529,
         "revenue_growth_yoy_pct": 20.7,
         "earnings_growth_yoy_pct": 225.2,
@@ -6802,7 +6801,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "ADANIENT",
@@ -6827,7 +6826,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "NTPC",
@@ -6835,7 +6834,7 @@
         "name": "NTPC Ltd.",
         "sector": "Power",
         "market_cap": 3066086031360,
-        "pe_ratio": 10.610739,
+        "pe_ratio": 10.515465,
         "debt_to_equity": 126.0,
         "revenue_growth_yoy_pct": 21.2,
         "earnings_growth_yoy_pct": 38.6,
@@ -6880,7 +6879,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "BAJAJFINSV",
@@ -6888,7 +6887,7 @@
         "name": "Bajaj Finserv Ltd.",
         "sector": "Financial Services",
         "market_cap": 2918366314496,
-        "pe_ratio": 28.643003,
+        "pe_ratio": 27.560827,
         "debt_to_equity": 281.687,
         "revenue_growth_yoy_pct": 17.2,
         "earnings_growth_yoy_pct": 23.2,
@@ -6908,14 +6907,14 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BAJAJ-AUTO",
         "yf_symbol": "BAJAJ-AUTO.NS",
         "name": "Bajaj Auto Ltd.",
         "sector": "Automobile and Auto Components",
-        "market_cap": 2853837996032,
+        "market_cap": 2851489710080,
         "pe_ratio": 22.152304,
         "debt_to_equity": 69.647,
         "revenue_growth_yoy_pct": 57.4,
@@ -6935,7 +6934,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "ONGC",
@@ -6960,7 +6959,35 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
+      },
+      {
+        "symbol": "LICI",
+        "yf_symbol": "LICI.NS",
+        "name": "Life Insurance Corporation of India",
+        "sector": "Financial Services",
+        "market_cap": 2539486445568,
+        "pe_ratio": 8.178855,
+        "debt_to_equity": null,
+        "revenue_growth_yoy_pct": 9.8,
+        "earnings_growth_yoy_pct": 758.3,
+        "price": 401.5,
+        "week52_low": 362.83,
+        "week52_high": 450.92,
+        "all_time_high": 594.05,
+        "sma20": 408.94,
+        "sma50": 401.75,
+        "sma100": 403.59,
+        "sma200": 406.52,
+        "rsi14": 44.0,
+        "volume_trend_pct": -67.7,
+        "trend": "Downtrend",
+        "buying_range": true,
+        "buying_range_basis": [
+          "50DMA",
+          "100DMA"
+        ],
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "POWERGRID",
@@ -7015,7 +7042,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "ASIANPAINT",
@@ -7043,7 +7070,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "COALINDIA",
@@ -7068,7 +7095,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "EICHERMOT",
@@ -7093,7 +7120,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "HINDZINC",
@@ -7101,7 +7128,7 @@
         "name": "Hindustan Zinc Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 2258010636288,
-        "pe_ratio": 10.698699,
+        "pe_ratio": 10.839757,
         "debt_to_equity": 22.209,
         "revenue_growth_yoy_pct": 76.1,
         "earnings_growth_yoy_pct": 142.1,
@@ -7120,7 +7147,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "DMART",
@@ -7128,7 +7155,7 @@
         "name": "Avenue Supermarts Ltd.",
         "sector": "Consumer Services",
         "market_cap": 2237504159744,
-        "pe_ratio": 71.72731,
+        "pe_ratio": 72.11942,
         "debt_to_equity": 16.338,
         "revenue_growth_yoy_pct": 17.8,
         "earnings_growth_yoy_pct": 8.7,
@@ -7147,7 +7174,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "GRASIM",
@@ -7178,6 +7205,31 @@
         "sector_pe_avg": 40.6
       },
       {
+        "symbol": "IOC",
+        "yf_symbol": "IOC.NS",
+        "name": "Indian Oil Corporation Ltd.",
+        "sector": "Oil Gas & Consumable Fuels",
+        "market_cap": 2071444455424,
+        "pe_ratio": 4.2766767,
+        "debt_to_equity": 58.206,
+        "revenue_growth_yoy_pct": 42.2,
+        "earnings_growth_yoy_pct": 173.6,
+        "price": 146.69,
+        "week52_low": 125.35,
+        "week52_high": 187.47,
+        "all_time_high": 202.12,
+        "sma20": 144.83,
+        "sma50": 140.87,
+        "sma100": 138.65,
+        "sma200": 140.86,
+        "rsi14": 56.2,
+        "volume_trend_pct": 2.8,
+        "trend": "Uptrend",
+        "buying_range": false,
+        "buying_range_basis": [],
+        "sector_pe_avg": 23.3
+      },
+      {
         "symbol": "SHRIRAMFIN",
         "yf_symbol": "SHRIRAMFIN.NS",
         "name": "Shriram Finance Ltd.",
@@ -7200,7 +7252,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "INDIGO",
@@ -7255,7 +7307,35 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
+      },
+      {
+        "symbol": "TVSMOTOR",
+        "yf_symbol": "TVSMOTOR.NS",
+        "name": "TVS Motor Company Ltd.",
+        "sector": "Automobile and Auto Components",
+        "market_cap": 2014959239168,
+        "pe_ratio": 52.63811,
+        "debt_to_equity": 320.877,
+        "revenue_growth_yoy_pct": 39.4,
+        "earnings_growth_yoy_pct": 50.2,
+        "price": 4240.0,
+        "week52_low": 3283.4,
+        "week52_high": 4613.9,
+        "all_time_high": 4613.9,
+        "sma20": 4379.49,
+        "sma50": 4330.46,
+        "sma100": 4272.64,
+        "sma200": 3916.26,
+        "rsi14": 42.2,
+        "volume_trend_pct": -2.3,
+        "trend": "Mixed",
+        "buying_range": true,
+        "buying_range_basis": [
+          "50DMA",
+          "100DMA"
+        ],
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "TATASTEEL",
@@ -7263,7 +7343,7 @@
         "name": "Tata Steel Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 1975664640000,
-        "pe_ratio": 16.709917,
+        "pe_ratio": 17.033333,
         "debt_to_equity": 96.863,
         "revenue_growth_yoy_pct": 11.5,
         "earnings_growth_yoy_pct": 18.1,
@@ -7280,7 +7360,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "TORNTPHARM",
@@ -7357,7 +7437,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "ADANIGREEN",
@@ -7390,7 +7470,7 @@
         "name": "Solar Industries India Ltd.",
         "sector": "Chemicals",
         "market_cap": 1759126749184,
-        "pe_ratio": 76.95657,
+        "pe_ratio": 77.91271,
         "debt_to_equity": 22.384,
         "revenue_growth_yoy_pct": 69.0,
         "earnings_growth_yoy_pct": 78.9,
@@ -7410,7 +7490,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "SBILIFE",
@@ -7438,7 +7518,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "MOTHERSON",
@@ -7466,7 +7546,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "BSE",
@@ -7491,7 +7571,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "TRENT",
@@ -7499,7 +7579,7 @@
         "name": "Trent Ltd.",
         "sector": "Consumer Services",
         "market_cap": 1712208871424,
-        "pe_ratio": 90.60384,
+        "pe_ratio": 91.04054,
         "debt_to_equity": 29.486,
         "revenue_growth_yoy_pct": 21.9,
         "earnings_growth_yoy_pct": 23.1,
@@ -7518,7 +7598,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "BOSCHLTD",
@@ -7543,7 +7623,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "TECHM",
@@ -7551,7 +7631,7 @@
         "name": "Tech Mahindra Ltd.",
         "sector": "Information Technology",
         "market_cap": 1663003787264,
-        "pe_ratio": 28.630665,
+        "pe_ratio": 28.76938,
         "debt_to_equity": 7.249,
         "revenue_growth_yoy_pct": 15.6,
         "earnings_growth_yoy_pct": 32.5,
@@ -7570,7 +7650,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "PNB",
@@ -7595,7 +7675,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "PIDILITIND",
@@ -7603,7 +7683,7 @@
         "name": "Pidilite Industries Ltd.",
         "sector": "Chemicals",
         "market_cap": 1610340237312,
-        "pe_ratio": 59.75057,
+        "pe_ratio": 60.045574,
         "debt_to_equity": 3.069,
         "revenue_growth_yoy_pct": 20.9,
         "earnings_growth_yoy_pct": 6.2,
@@ -7623,7 +7703,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "ABB",
@@ -7648,7 +7728,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "LAURUSLABS",
@@ -7681,7 +7761,7 @@
         "name": "Bharat Heavy Electricals Ltd.",
         "sector": "Capital Goods",
         "market_cap": 1572499881984,
-        "pe_ratio": 54.60701,
+        "pe_ratio": 54.739395,
         "debt_to_equity": 22.496,
         "revenue_growth_yoy_pct": 27.2,
         "earnings_growth_yoy_pct": 118.5,
@@ -7698,7 +7778,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "ADANIENSOL",
@@ -7748,7 +7828,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "UNIONBANK",
@@ -7775,7 +7855,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "CHOLAFIN",
@@ -7803,7 +7883,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "GROWW",
@@ -7828,7 +7908,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "HYUNDAI",
@@ -7853,7 +7933,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "TMCV",
@@ -7861,7 +7941,7 @@
         "name": "Tata Motors Ltd.",
         "sector": "Capital Goods",
         "market_cap": 1477193498624,
-        "pe_ratio": 23.387756,
+        "pe_ratio": 23.038485,
         "debt_to_equity": 24.605,
         "revenue_growth_yoy_pct": 35.1,
         "earnings_growth_yoy_pct": null,
@@ -7878,7 +7958,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "ICICIAMC",
@@ -7906,7 +7986,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "TATACAP",
@@ -7914,7 +7994,7 @@
         "name": "Tata Capital Ltd.",
         "sector": "Financial Services",
         "market_cap": 1421025476608,
-        "pe_ratio": 23.951672,
+        "pe_ratio": 23.74912,
         "debt_to_equity": 518.106,
         "revenue_growth_yoy_pct": 34.4,
         "earnings_growth_yoy_pct": 43.2,
@@ -7934,7 +8014,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "VBL",
@@ -7942,7 +8022,7 @@
         "name": "Varun Beverages Ltd.",
         "sector": "Fast Moving Consumer Goods",
         "market_cap": 1414583549952,
-        "pe_ratio": 144.70589,
+        "pe_ratio": 143.71133,
         "debt_to_equity": 15.869,
         "revenue_growth_yoy_pct": 34.9,
         "earnings_growth_yoy_pct": 11.9,
@@ -7962,7 +8042,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "JIOFIN",
@@ -7987,7 +8067,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "POWERINDIA",
@@ -8015,7 +8095,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "VAML",
@@ -8023,7 +8103,7 @@
         "name": "Vedanta Aluminium Metal Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 1365868937216,
-        "pe_ratio": 20.615793,
+        "pe_ratio": 21.555761,
         "debt_to_equity": 105.473,
         "revenue_growth_yoy_pct": 41.8,
         "earnings_growth_yoy_pct": 117.6,
@@ -8040,7 +8120,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "APOLLOHOSP",
@@ -8048,7 +8128,7 @@
         "name": "Apollo Hospitals Enterprise Ltd.",
         "sector": "Healthcare",
         "market_cap": 1359843426304,
-        "pe_ratio": 60.473816,
+        "pe_ratio": 60.40815,
         "debt_to_equity": 73.041,
         "revenue_growth_yoy_pct": 20.8,
         "earnings_growth_yoy_pct": 31.9,
@@ -8073,7 +8153,7 @@
         "name": "Siemens Ltd.",
         "sector": "Capital Goods",
         "market_cap": 1326548910080,
-        "pe_ratio": 90.128235,
+        "pe_ratio": 91.3214,
         "debt_to_equity": 2.436,
         "revenue_growth_yoy_pct": 17.0,
         "earnings_growth_yoy_pct": 3.9,
@@ -8092,7 +8172,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "ZYDUSLIFE",
@@ -8100,7 +8180,7 @@
         "name": "Zydus Lifesciences Ltd.",
         "sector": "Healthcare",
         "market_cap": 1306929397760,
-        "pe_ratio": 31.307049,
+        "pe_ratio": 31.247316,
         "debt_to_equity": 46.059,
         "revenue_growth_yoy_pct": 29.2,
         "earnings_growth_yoy_pct": -25.8,
@@ -8144,7 +8224,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BAJAJHLDNG",
@@ -8172,7 +8252,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BPCL",
@@ -8199,7 +8279,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "INDHOTEL",
@@ -8226,7 +8306,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "CIPLA",
@@ -8234,7 +8314,7 @@
         "name": "Cipla Ltd.",
         "sector": "Healthcare",
         "market_cap": 1241406767104,
-        "pe_ratio": 43.653408,
+        "pe_ratio": 42.873882,
         "debt_to_equity": 1.969,
         "revenue_growth_yoy_pct": -1.1,
         "earnings_growth_yoy_pct": -35.0,
@@ -8276,7 +8356,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "LENSKART",
@@ -8303,7 +8383,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "MARICO",
@@ -8311,7 +8391,7 @@
         "name": "Marico Ltd.",
         "sector": "Fast Moving Consumer Goods",
         "market_cap": 1233183309824,
-        "pe_ratio": 60.97561,
+        "pe_ratio": 61.05398,
         "debt_to_equity": 24.466,
         "revenue_growth_yoy_pct": 11.9,
         "earnings_growth_yoy_pct": 30.9,
@@ -8328,7 +8408,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "CGPOWER",
@@ -8353,7 +8433,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "LTM",
@@ -8378,7 +8458,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "GAIL",
@@ -8406,7 +8486,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "LODHA",
@@ -8414,7 +8494,7 @@
         "name": "Lodha Developers Ltd.",
         "sector": "Realty",
         "market_cap": 1186110767104,
-        "pe_ratio": 27.432402,
+        "pe_ratio": 27.36915,
         "debt_to_equity": 41.126,
         "revenue_growth_yoy_pct": 17.6,
         "earnings_growth_yoy_pct": 28.6,
@@ -8442,7 +8522,7 @@
         "name": "Siemens Energy India Ltd.",
         "sector": "Capital Goods",
         "market_cap": 1182391336960,
-        "pe_ratio": 66.63054,
+        "pe_ratio": 66.390724,
         "debt_to_equity": 4.621,
         "revenue_growth_yoy_pct": 30.5,
         "earnings_growth_yoy_pct": 81.5,
@@ -8459,7 +8539,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "INDIANB",
@@ -8467,7 +8547,7 @@
         "name": "Indian Bank",
         "sector": "Financial Services",
         "market_cap": 1175360765952,
-        "pe_ratio": 8.970906,
+        "pe_ratio": 8.892285,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 14.4,
         "earnings_growth_yoy_pct": 14.0,
@@ -8487,7 +8567,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "IDEA",
@@ -8512,7 +8592,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 23.1
+        "sector_pe_avg": 23.2
       },
       {
         "symbol": "CUMMINSIND",
@@ -8539,7 +8619,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "MANKIND",
@@ -8591,7 +8671,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "TATACONSUM",
@@ -8616,7 +8696,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "LGEINDIA",
@@ -8624,7 +8704,7 @@
         "name": "LG Electronics India Ltd.",
         "sector": "Consumer Durables",
         "market_cap": 1125811879936,
-        "pe_ratio": 59.40544,
+        "pe_ratio": 58.483776,
         "debt_to_equity": 5.472,
         "revenue_growth_yoy_pct": 19.5,
         "earnings_growth_yoy_pct": 25.6,
@@ -8643,7 +8723,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "HDFCAMC",
@@ -8651,7 +8731,7 @@
         "name": "HDFC Asset Management Company Ltd.",
         "sector": "Financial Services",
         "market_cap": 1124649664512,
-        "pe_ratio": 37.8558,
+        "pe_ratio": 37.8394,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 10.5,
         "earnings_growth_yoy_pct": 4.2,
@@ -8670,7 +8750,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "CANBK",
@@ -8698,7 +8778,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "AUROPHARMA",
@@ -8778,7 +8858,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "ABCAPITAL",
@@ -8806,7 +8886,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "NYKAA",
@@ -8814,7 +8894,7 @@
         "name": "FSN E-Commerce Ventures Ltd.",
         "sector": "Consumer Services",
         "market_cap": 1076751302656,
-        "pe_ratio": 335.49106,
+        "pe_ratio": 329.60526,
         "debt_to_equity": 89.469,
         "revenue_growth_yoy_pct": 28.1,
         "earnings_growth_yoy_pct": 191.7,
@@ -8831,7 +8911,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "POLYCAB",
@@ -8839,7 +8919,7 @@
         "name": "Polycab India Ltd.",
         "sector": "Capital Goods",
         "market_cap": 1067684528128,
-        "pe_ratio": 34.195667,
+        "pe_ratio": 33.611652,
         "debt_to_equity": 2.054,
         "revenue_growth_yoy_pct": 52.8,
         "earnings_growth_yoy_pct": 42.5,
@@ -8856,7 +8936,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "MAXHEALTH",
@@ -8909,7 +8989,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "GVT&D",
@@ -8936,7 +9016,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "PAYTM",
@@ -8961,7 +9041,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "TATAPOWER",
@@ -8994,7 +9074,7 @@
         "name": "Indian Railway Finance Corporation Ltd.",
         "sector": "Financial Services",
         "market_cap": 1006797717504,
-        "pe_ratio": 13.587301,
+        "pe_ratio": 13.6595745,
         "debt_to_equity": 715.064,
         "revenue_growth_yoy_pct": 10.1,
         "earnings_growth_yoy_pct": 10.3,
@@ -9013,7 +9093,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "PFC",
@@ -9038,7 +9118,32 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
+      },
+      {
+        "symbol": "MCX",
+        "yf_symbol": "MCX.NS",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "market_cap": 1002785538048,
+        "pe_ratio": 67.96619,
+        "debt_to_equity": 0.182,
+        "revenue_growth_yoy_pct": 112.4,
+        "earnings_growth_yoy_pct": 130.2,
+        "price": 3940.0,
+        "week52_low": 2005.0,
+        "week52_high": 4146.9,
+        "all_time_high": 4146.9,
+        "sma20": 4043.6,
+        "sma50": 3655.69,
+        "sma100": 3403.0,
+        "sma200": 3109.95,
+        "rsi14": 51.5,
+        "volume_trend_pct": -13.6,
+        "trend": "Uptrend",
+        "buying_range": false,
+        "buying_range_basis": [],
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "PERSISTENT",
@@ -9065,7 +9170,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "MUTHOOTFIN",
@@ -9073,7 +9178,7 @@
         "name": "Muthoot Finance Ltd.",
         "sector": "Financial Services",
         "market_cap": 992430063616,
-        "pe_ratio": 8.135325,
+        "pe_ratio": 8.136664,
         "debt_to_equity": 401.441,
         "revenue_growth_yoy_pct": 28.8,
         "earnings_growth_yoy_pct": 34.1,
@@ -9090,7 +9195,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "GMRAIRPORT",
@@ -9167,7 +9272,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "INDUSTOWER",
@@ -9175,7 +9280,7 @@
         "name": "Indus Towers Ltd.",
         "sector": "Telecommunication",
         "market_cap": 955343044608,
-        "pe_ratio": 13.437847,
+        "pe_ratio": 13.183473,
         "debt_to_equity": 55.704,
         "revenue_growth_yoy_pct": 4.0,
         "earnings_growth_yoy_pct": -2.4,
@@ -9192,7 +9297,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 23.1
+        "sector_pe_avg": 23.2
       },
       {
         "symbol": "UNITDSPR",
@@ -9217,7 +9322,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "GLENMARK",
@@ -9267,7 +9372,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "BHARATFORG",
@@ -9294,7 +9399,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "LLOYDSME",
@@ -9319,7 +9424,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "JSWENERGY",
@@ -9352,7 +9457,7 @@
         "name": "Godrej Consumer Products Ltd.",
         "sector": "Fast Moving Consumer Goods",
         "market_cap": 866872524800,
-        "pe_ratio": 42.994923,
+        "pe_ratio": 43.8179,
         "debt_to_equity": 39.999,
         "revenue_growth_yoy_pct": 15.4,
         "earnings_growth_yoy_pct": 13.8,
@@ -9369,7 +9474,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "VEDL",
@@ -9377,7 +9482,7 @@
         "name": "Vedanta Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 866865971200,
-        "pe_ratio": 7.639367,
+        "pe_ratio": 7.7867413,
         "debt_to_equity": 134.123,
         "revenue_growth_yoy_pct": -34.2,
         "earnings_growth_yoy_pct": 103.9,
@@ -9394,7 +9499,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "ATHERENERG",
@@ -9419,7 +9524,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "FEDERALBNK",
@@ -9447,7 +9552,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "HINDPETRO",
@@ -9472,7 +9577,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "ICICIGI",
@@ -9500,7 +9605,32 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
+      },
+      {
+        "symbol": "ASHOKLEY",
+        "yf_symbol": "ASHOKLEY.NS",
+        "name": "Ashok Leyland Ltd.",
+        "sector": "Capital Goods",
+        "market_cap": 825335283712,
+        "pe_ratio": 23.186468,
+        "debt_to_equity": 376.705,
+        "revenue_growth_yoy_pct": 35.4,
+        "earnings_growth_yoy_pct": 10.9,
+        "price": 140.51,
+        "week52_low": 138.58,
+        "week52_high": 211.92,
+        "all_time_high": 211.92,
+        "sma20": 148.51,
+        "sma50": 152.93,
+        "sma100": 159.46,
+        "sma200": 160.82,
+        "rsi14": 31.9,
+        "volume_trend_pct": 4.4,
+        "trend": "Downtrend",
+        "buying_range": false,
+        "buying_range_basis": [],
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "PHOENIXLTD",
@@ -9550,7 +9680,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.5
+        "sector_pe_avg": 26.4
       },
       {
         "symbol": "AMBUJACEM",
@@ -9608,7 +9738,7 @@
         "name": "IndusInd Bank Ltd.",
         "sector": "Financial Services",
         "market_cap": 790987735040,
-        "pe_ratio": 26.246122,
+        "pe_ratio": 25.62989,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 63.1,
         "earnings_growth_yoy_pct": null,
@@ -9625,7 +9755,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "IDBI",
@@ -9650,7 +9780,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "MOTILALOFS",
@@ -9658,7 +9788,7 @@
         "name": "Motilal Oswal Financial Services Ltd.",
         "sector": "Financial Services",
         "market_cap": 778204217344,
-        "pe_ratio": 29.297888,
+        "pe_ratio": 29.271284,
         "debt_to_equity": 172.269,
         "revenue_growth_yoy_pct": 67.5,
         "earnings_growth_yoy_pct": 196.1,
@@ -9675,7 +9805,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "AUBANK",
@@ -9702,14 +9832,14 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "UNOMINDA",
         "yf_symbol": "UNOMINDA.NS",
         "name": "UNO Minda Ltd.",
         "sector": "Automobile and Auto Components",
-        "market_cap": 770918711296,
+        "market_cap": 770904883200,
         "pe_ratio": 58.526962,
         "debt_to_equity": 37.171,
         "revenue_growth_yoy_pct": 38.3,
@@ -9727,7 +9857,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "NAUKRI",
@@ -9754,7 +9884,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "NHPC",
@@ -9815,7 +9945,7 @@
         "name": "Dixon Technologies (India) Ltd.",
         "sector": "Consumer Durables",
         "market_cap": 757536522240,
-        "pe_ratio": 44.33942,
+        "pe_ratio": 43.350716,
         "debt_to_equity": 18.377,
         "revenue_growth_yoy_pct": 46.7,
         "earnings_growth_yoy_pct": -45.1,
@@ -9834,7 +9964,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "MAZDOCK",
@@ -9861,7 +9991,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "JSWINFRA",
@@ -9911,7 +10041,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "BANKINDIA",
@@ -9936,7 +10066,32 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
+      },
+      {
+        "symbol": "RECLTD",
+        "yf_symbol": "RECLTD.NS",
+        "name": "REC Ltd.",
+        "sector": "Financial Services",
+        "market_cap": 736907755520,
+        "pe_ratio": 4.8916273,
+        "debt_to_equity": 564.683,
+        "revenue_growth_yoy_pct": -12.9,
+        "earnings_growth_yoy_pct": -21.2,
+        "price": 279.85,
+        "week52_low": 278.35,
+        "week52_high": 385.25,
+        "all_time_high": 645.8,
+        "sma20": 289.36,
+        "sma50": 294.51,
+        "sma100": 308.57,
+        "sma200": 329.0,
+        "rsi14": 39.1,
+        "volume_trend_pct": -58.3,
+        "trend": "Downtrend",
+        "buying_range": false,
+        "buying_range_basis": [],
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BHARTIHEXA",
@@ -9961,7 +10116,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 23.1
+        "sector_pe_avg": 23.2
       },
       {
         "symbol": "SRF",
@@ -9986,7 +10141,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "PRESTIGE",
@@ -10021,7 +10176,7 @@
         "name": "IDFC First Bank Ltd.",
         "sector": "Financial Services",
         "market_cap": 691463651328,
-        "pe_ratio": 23.226086,
+        "pe_ratio": 23.567646,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 32.5,
         "earnings_growth_yoy_pct": 245.7,
@@ -10041,7 +10196,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BIOCON",
@@ -10074,7 +10229,7 @@
         "name": "Fortis Healthcare Ltd.",
         "sector": "Healthcare",
         "market_cap": 685199982592,
-        "pe_ratio": 64.87491,
+        "pe_ratio": 65.9593,
         "debt_to_equity": 29.404,
         "revenue_growth_yoy_pct": 17.3,
         "earnings_growth_yoy_pct": -2.8,
@@ -10119,7 +10274,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "OIL",
@@ -10127,7 +10282,7 @@
         "name": "Oil India Ltd.",
         "sector": "Oil Gas & Consumable Fuels",
         "market_cap": 677156814848,
-        "pe_ratio": 7.407473,
+        "pe_ratio": 7.198685,
         "debt_to_equity": 58.791,
         "revenue_growth_yoy_pct": 37.4,
         "earnings_growth_yoy_pct": 61.6,
@@ -10144,7 +10299,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "DABUR",
@@ -10172,7 +10327,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "NTPCGREEN",
@@ -10224,7 +10379,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "BAJAJHFL",
@@ -10251,7 +10406,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "ICICILIFE",
@@ -10278,7 +10433,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "RBLBANK",
@@ -10303,7 +10458,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "OBEROIRLTY",
@@ -10311,7 +10466,7 @@
         "name": "Oberoi Realty Ltd.",
         "sector": "Realty",
         "market_cap": 639939969024,
-        "pe_ratio": 24.329556,
+        "pe_ratio": 24.14266,
         "debt_to_equity": 13.82,
         "revenue_growth_yoy_pct": -6.1,
         "earnings_growth_yoy_pct": 0.2,
@@ -10356,7 +10511,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 49.6
+        "sector_pe_avg": 49.3
       },
       {
         "symbol": "SAIL",
@@ -10364,7 +10519,7 @@
         "name": "Steel Authority of India Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 633002983424,
-        "pe_ratio": 11.293294,
+        "pe_ratio": 11.064981,
         "debt_to_equity": 50.327,
         "revenue_growth_yoy_pct": 19.8,
         "earnings_growth_yoy_pct": 319.8,
@@ -10381,7 +10536,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "ALKEM",
@@ -10436,7 +10591,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "NAM-INDIA",
@@ -10461,7 +10616,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "YESBANK",
@@ -10488,7 +10643,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "NAVINFLUOR",
@@ -10513,7 +10668,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "COROMANDEL",
@@ -10538,7 +10693,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "FLUOROCHEM",
@@ -10563,7 +10718,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "SONACOMS",
@@ -10588,7 +10743,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "WELCORP",
@@ -10616,7 +10771,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "ANTHEM",
@@ -10649,7 +10804,7 @@
         "name": "Aegis Logistics Ltd.",
         "sector": "Oil Gas & Consumable Fuels",
         "market_cap": 598990716928,
-        "pe_ratio": 39.73286,
+        "pe_ratio": 41.53319,
         "debt_to_equity": 51.01,
         "revenue_growth_yoy_pct": -3.5,
         "earnings_growth_yoy_pct": 44.9,
@@ -10666,7 +10821,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "TORNTPOWER",
@@ -10699,7 +10854,7 @@
         "name": "Jindal Stainless Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 577404338176,
-        "pe_ratio": 17.73372,
+        "pe_ratio": 17.31264,
         "debt_to_equity": 35.926,
         "revenue_growth_yoy_pct": 18.2,
         "earnings_growth_yoy_pct": 10.8,
@@ -10719,7 +10874,7 @@
           "50DMA",
           "100DMA"
         ],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "SCHAEFFLER",
@@ -10727,7 +10882,7 @@
         "name": "Schaeffler India Ltd.",
         "sector": "Automobile and Auto Components",
         "market_cap": 577026260992,
-        "pe_ratio": 44.494396,
+        "pe_ratio": 45.191574,
         "debt_to_equity": 0.783,
         "revenue_growth_yoy_pct": 26.9,
         "earnings_growth_yoy_pct": 20.5,
@@ -10746,7 +10901,7 @@
         "buying_range_basis": [
           "50DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "NMDC",
@@ -10754,7 +10909,7 @@
         "name": "NMDC Ltd.",
         "sector": "Metals & Mining",
         "market_cap": 572347318272,
-        "pe_ratio": 7.6950355,
+        "pe_ratio": 7.704142,
         "debt_to_equity": 19.795,
         "revenue_growth_yoy_pct": 4.1,
         "earnings_growth_yoy_pct": -1.6,
@@ -10771,7 +10926,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "ABBOTINDIA",
@@ -10779,7 +10934,7 @@
         "name": "Abbott India Ltd.",
         "sector": "Healthcare",
         "market_cap": 571606237184,
-        "pe_ratio": 34.584282,
+        "pe_ratio": 34.163067,
         "debt_to_equity": 3.614,
         "revenue_growth_yoy_pct": 11.0,
         "earnings_growth_yoy_pct": 9.2,
@@ -10807,7 +10962,7 @@
         "name": "PB Fintech Ltd.",
         "sector": "Financial Services",
         "market_cap": 570538524672,
-        "pe_ratio": 70.81986,
+        "pe_ratio": 71.43855,
         "debt_to_equity": 5.276,
         "revenue_growth_yoy_pct": 35.0,
         "earnings_growth_yoy_pct": 42.9,
@@ -10824,7 +10979,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "RADICO",
@@ -10849,7 +11004,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "GICRE",
@@ -10857,7 +11012,7 @@
         "name": "General Insurance Corporation of India",
         "sector": "Financial Services",
         "market_cap": 560530784256,
-        "pe_ratio": 6.25,
+        "pe_ratio": 6.23293,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 17.6,
         "earnings_growth_yoy_pct": 3.2,
@@ -10874,7 +11029,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "GLAND",
@@ -10882,7 +11037,7 @@
         "name": "Gland Pharma Ltd.",
         "sector": "Healthcare",
         "market_cap": 554795597824,
-        "pe_ratio": 43.97201,
+        "pe_ratio": 44.85791,
         "debt_to_equity": 2.351,
         "revenue_growth_yoy_pct": 23.3,
         "earnings_growth_yoy_pct": 58.0,
@@ -10907,7 +11062,7 @@
         "name": "Waaree Energies Ltd.",
         "sector": "Capital Goods",
         "market_cap": 553441165312,
-        "pe_ratio": 15.275904,
+        "pe_ratio": 15.011313,
         "debt_to_equity": 30.592,
         "revenue_growth_yoy_pct": 23.9,
         "earnings_growth_yoy_pct": -14.8,
@@ -10924,7 +11079,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "MRF",
@@ -10951,7 +11106,7 @@
         "buying_range_basis": [
           "100DMA"
         ],
-        "sector_pe_avg": 41.5
+        "sector_pe_avg": 42.4
       },
       {
         "symbol": "CUPID",
@@ -10959,7 +11114,7 @@
         "name": "Cupid Ltd.",
         "sector": "Fast Moving Consumer Goods",
         "market_cap": 545058226176,
-        "pe_ratio": 324.28,
+        "pe_ratio": 343.51697,
         "debt_to_equity": 20.193,
         "revenue_growth_yoy_pct": 122.5,
         "earnings_growth_yoy_pct": 130.3,
@@ -10976,7 +11131,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 80.8
+        "sector_pe_avg": 82.5
       },
       {
         "symbol": "SWIGGY",
@@ -11001,7 +11156,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 213.8
+        "sector_pe_avg": 217.0
       },
       {
         "symbol": "ATGL",
@@ -11026,7 +11181,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "CPPLUS",
@@ -11051,7 +11206,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 58.0
+        "sector_pe_avg": 56.1
       },
       {
         "symbol": "GODREJPROP",
@@ -11104,7 +11259,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 17.4
+        "sector_pe_avg": 17.5
       },
       {
         "symbol": "360ONE",
@@ -11129,7 +11284,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "IOB",
@@ -11137,7 +11292,7 @@
         "name": "Indian Overseas Bank",
         "sector": "Financial Services",
         "market_cap": 535140663296,
-        "pe_ratio": 8.102041,
+        "pe_ratio": 8.125731,
         "debt_to_equity": null,
         "revenue_growth_yoy_pct": 10.4,
         "earnings_growth_yoy_pct": 56.9,
@@ -11154,7 +11309,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "LINDEINDIA",
@@ -11179,7 +11334,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "FACT",
@@ -11204,7 +11359,7 @@
         "trend": "Mixed",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 67.3
+        "sector_pe_avg": 67.5
       },
       {
         "symbol": "SBICARD",
@@ -11229,7 +11384,7 @@
         "trend": "Downtrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       },
       {
         "symbol": "PETRONET",
@@ -11254,7 +11409,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 25.1
+        "sector_pe_avg": 23.3
       },
       {
         "symbol": "POONAWALLA",
@@ -11279,7 +11434,7 @@
         "trend": "Uptrend",
         "buying_range": false,
         "buying_range_basis": [],
-        "sector_pe_avg": 27.3
+        "sector_pe_avg": 27.6
       }
     ]
   },
@@ -11288,7 +11443,7 @@
     "us_in_scope": 235,
     "us_errors": 0,
     "india_candidates_scanned": 500,
-    "india_in_scope": 197,
+    "india_in_scope": 203,
     "india_errors": 0
   }
 }
